@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F7FA"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <!-- App Header -->
+
+
+    <!-- Cards Container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:layout_marginTop="30dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <!-- App Logo/Title -->
+
+        <ImageView
+            android:layout_width="98dp"
+            android:layout_height="104dp"
+            android:src="@drawable/logo">
+
+        </ImageView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:letterSpacing="0.05"
+            android:text="FixMyStreet+"
+            android:textColor="#2E86C1"
+            android:textSize="42sp"
+            android:textStyle="bold" />
+
+
+        <!-- Divider -->
+        <View
+            android:layout_width="200dp"
+            android:layout_height="2dp"
+            android:layout_marginTop="16dp"
+            android:background="#2E86C1" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <!-- Card 1: Report -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="12dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="8dp"
+                app:cardUseCompatPadding="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp"
+                    android:gravity="center">
+
+                    <!-- Placeholder for Report Image -->
+                    <!-- Replace this TextView with your ImageView when you add images -->
+                    <ImageView
+                        android:id="@+id/reportImagePlaceholder"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:gravity="center"
+                        android:textColor="#666"
+                        android:background="#EAF2F8"
+                        android:padding="10dp"
+                        android:src="@drawable/reportimg"
+                        android:layout_marginBottom="20dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Report Issue"
+                        android:textSize="20sp"
+                        android:textColor="#2C3E50"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Report street problems like potholes, broken lights, or garbage"
+                        android:textSize="14sp"
+                        android:textColor="#7F8C8D"
+                        android:gravity="center"
+                        android:layout_marginBottom="16dp"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"/>
+
+                    <Button
+                        android:id="@+id/btnReport"
+                        android:layout_width="150dp"
+                        android:layout_height="45dp"
+                        android:text="Report Now"
+                        android:textSize="16sp"
+                        android:textColor="#FFFFFF"
+                        android:background="@drawable/btn_primary_background"
+                        android:padding="0dp"/>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Card 2: My Reports -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="12dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="8dp"
+                app:cardUseCompatPadding="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp"
+                    android:gravity="center">
+
+                    <!-- Placeholder for My Reports Image -->
+                    <!-- Replace this TextView with your ImageView when you add images -->
+                    <ImageView
+                        android:id="@+id/myReportsImagePlaceholder"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:gravity="center"
+                        android:src="@drawable/myreportsimg"
+                        android:textColor="#666"
+                        android:background="#FEF9E7"
+                        android:padding="10dp"
+                        android:layout_marginBottom="20dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="My Reports"
+                        android:textSize="20sp"
+                        android:textColor="#2C3E50"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="View and track all your submitted reports"
+                        android:textSize="14sp"
+                        android:textColor="#7F8C8D"
+                        android:gravity="center"
+                        android:layout_marginBottom="16dp"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"/>
+
+                    <Button
+                        android:id="@+id/btnMyReports"
+                        android:layout_width="150dp"
+                        android:layout_height="45dp"
+                        android:text="View Reports"
+                        android:textSize="16sp"
+                        android:textColor="#FFFFFF"
+                        android:background="@drawable/btn_secondary_background"
+                        android:padding="0dp"/>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Card 3: Feedback -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="12dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="8dp"
+                app:cardUseCompatPadding="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp"
+                    android:gravity="center">
+
+                    <!-- Placeholder for Feedback Image -->
+                    <!-- Replace this TextView with your ImageView when you add images -->
+                    <ImageView
+                        android:id="@+id/feedbackImagePlaceholder"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/feedbackimg"
+                        android:gravity="center"
+                        android:textColor="#666"
+                        android:background="#E8F6F3"
+                        android:padding="10dp"
+                        android:layout_marginBottom="20dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Feedback"
+                        android:textSize="20sp"
+                        android:textColor="#2C3E50"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Share your feedback or suggestions with us"
+                        android:textSize="14sp"
+                        android:textColor="#7F8C8D"
+                        android:gravity="center"
+                        android:layout_marginBottom="16dp"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"/>
+
+                    <Button
+                        android:id="@+id/btnFeedback"
+                        android:layout_width="150dp"
+                        android:layout_height="45dp"
+                        android:text="Give Feedback"
+                        android:textSize="16sp"
+                        android:textColor="#FFFFFF"
+                        android:background="@drawable/btn_accent_background"
+                        android:padding="0dp"/>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Card 4: About Developers -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="12dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="8dp"
+                app:cardUseCompatPadding="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp"
+                    android:gravity="center">
+
+                    <!-- Placeholder for Feedback Image -->
+                    <!-- Replace this TextView with your ImageView when you add images -->
+                    <ImageView
+                        android:id="@+id/feedbackImagePlaceholde"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/aboutus"
+                        android:gravity="center"
+                        android:textColor="#666"
+                        android:background="#E8F6F3"
+                        android:padding="10dp"
+                        android:layout_marginBottom="20dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="About Developers"
+                        android:textSize="20sp"
+                        android:textColor="#2C3E50"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Know more about us"
+                        android:textSize="14sp"
+                        android:textColor="#7F8C8D"
+                        android:gravity="center"
+                        android:layout_marginBottom="16dp"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"/>
+
+                    <Button
+                        android:id="@+id/btnAboutus"
+                        android:layout_width="150dp"
+                        android:layout_height="45dp"
+                        android:text="About Us"
+                        android:textSize="16sp"
+                        android:textColor="#FFFFFF"
+                        android:background="@drawable/btn_accent_background"
+                        android:padding="0dp"/>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+
+
+            <!-- Footer Note -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Helping make our streets better"
+                android:textSize="14sp"
+                android:textColor="#95A5A6"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="32dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
